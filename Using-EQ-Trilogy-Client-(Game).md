@@ -6,4 +6,4 @@ Make a shortcut on your desktop to eqw.exe (you can change the icon too if you w
 
 3. Run eqw.exe and point to eqgame.exe. The game will now launch. Select VooDoo as your 3D card. Login with the credentials in the "accounts" table in the DB.
 
-NOTE: You can run eqgame.exe with patchme argument, but for some reason you will get disconnected immediately.
+**NOTE:** You can run eqgame.exe with patchme argument, but for some reason you will get disconnected immediately.
