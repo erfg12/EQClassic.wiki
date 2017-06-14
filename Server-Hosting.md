@@ -10,7 +10,7 @@ Unzip "EQClassic Alpha Server Files" to your desktop. Put "Quest Files" and "Map
 - **MySQL Workbench** (https://dev.mysql.com/downloads/workbench/)
 
 **3)** Make database table data.
-1. Open MySQL Workbench1.
+1. Open MySQL Workbench.
 2. connect to 127.0.0.1
 3. make a new schema called eqclassic, and make it default.
 4. open the eqclassic.sql file in MySQL Workbench and run it.
